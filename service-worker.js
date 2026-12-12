@@ -1,5 +1,5 @@
-const CACHE_NAME = 'my-health-log-5100017baad3be22';
-const BUILD_VERSION = '2026.11.28-d2b863efc55e';
+const CACHE_NAME = 'my-health-log-9eb5ba4c4a7ab42f';
+const BUILD_VERSION = '2026.12.12-2dfa1a0176b0';
 const APP_SHELL = [
   './index.html', './my_health_log.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-192.png',
